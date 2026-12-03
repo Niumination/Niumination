@@ -83,13 +83,13 @@ North star saya adalah membangun **sistem otonom yang dapat dipercaya** untuk pe
 ## Recent Activity
 
 <!-- ACTIVITY_START -->
+- [2 Des 2026] Pushed 0 commit to [Niumination/Niu-Humanoid](https://github.com/Niumination/Niu-Humanoid) — 
+- [2 Des 2026] Pushed 0 commit to [Niumination/apex-humanoid-rebuild](https://github.com/Niumination/apex-humanoid-rebuild) — 
+- [2 Des 2026] Pushed 0 commit to [Niumination/Niu-Humanoid](https://github.com/Niumination/Niu-Humanoid) — 
+- [2 Des 2026] Pushed 0 commit to [Niumination/ecosystem-config](https://github.com/Niumination/ecosystem-config) — 
+- [2 Des 2026] Pushed 0 commit to [Niumination/apex-humanoid-rebuild](https://github.com/Niumination/apex-humanoid-rebuild) — 
+- [1 Des 2026] Pushed 0 commit to [Niumination/mata-aihackfest-2026](https://github.com/Niumination/mata-aihackfest-2026) — 
 - [2 Des 2026] Starred [kalil0321/reverse-api-engineer](https://github.com/kalil0321/reverse-api-engineer)
-- [1 Des 2026] Pushed 0 commit to [Niumination/mata-aihackfest-2026](https://github.com/Niumination/mata-aihackfest-2026) — 
-- [1 Des 2026] Pushed 0 commit to [Niumination/mata-aihackfest-2026](https://github.com/Niumination/mata-aihackfest-2026) — 
-- [1 Des 2026] Starred [anomalyco/rune](https://github.com/anomalyco/rune)
-- [1 Des 2026] Starred [anomalyco/opencode-rune](https://github.com/anomalyco/opencode-rune)
-- [29 Nov 2026] Pushed 0 commit to [Niumination/ecosystem-config](https://github.com/Niumination/ecosystem-config) — 
-- [29 Nov 2026] Pushed 0 commit to [Niumination/ecosystem-config](https://github.com/Niumination/ecosystem-config) — 
 <!-- ACTIVITY_END -->
 
 ---
