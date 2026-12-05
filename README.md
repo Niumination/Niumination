@@ -83,13 +83,13 @@ North star saya adalah membangun **sistem otonom yang dapat dipercaya** untuk pe
 ## Recent Activity
 
 <!-- ACTIVITY_START -->
+- [4 Des 2026] Pushed 0 commit to [Niumination/judol-hunter](https://github.com/Niumination/judol-hunter) — 
+- [4 Des 2026] Pushed 0 commit to [Niumination/zbmaus-vela-eco](https://github.com/Niumination/zbmaus-vela-eco) — 
+- [4 Des 2026] Pushed 0 commit to [Niumination/judol-hunter](https://github.com/Niumination/judol-hunter) — 
+- [4 Des 2026] Pushed 0 commit to [Niumination/ecosystem-config](https://github.com/Niumination/ecosystem-config) — 
+- [4 Des 2026] Pushed 0 commit to [Niumination/ecosystem-config](https://github.com/Niumination/ecosystem-config) — 
 - [4 Des 2026] Starred [deepseek-ai/dsh-superagent-prototype](https://github.com/deepseek-ai/dsh-superagent-prototype)
 - [2 Des 2026] Pushed 0 commit to [Niumination/mira-humanoid](https://github.com/Niumination/mira-humanoid) — 
-- [2 Des 2026] Pushed 0 commit to [Niumination/Niu-Humanoid](https://github.com/Niumination/Niu-Humanoid) — 
-- [2 Des 2026] Pushed 0 commit to [Niumination/mira-humanoid](https://github.com/Niumination/mira-humanoid) — 
-- [2 Des 2026] Pushed 0 commit to [Niumination/Niu-Humanoid](https://github.com/Niumination/Niu-Humanoid) — 
-- [2 Des 2026] Pushed 0 commit to [Niumination/apex-humanoid-rebuild](https://github.com/Niumination/apex-humanoid-rebuild) — 
-- [2 Des 2026] Pushed 0 commit to [Niumination/Niu-Humanoid](https://github.com/Niumination/Niu-Humanoid) — 
 <!-- ACTIVITY_END -->
 
 ---
