@@ -50,13 +50,13 @@ Ekosistem saya mencakup **40+ repositori aktif** — dari portal desa SSG hingga
 
 | Proyek | Fokus | Stack | Deploy |
 |--------|-------|-------|--------|
-| [**PemdiAcehTengah**](https://github.com/Niumination/PemdiAcehTengah) | Portal Pemerintah Digital — 52 OPD, 70 pages SSG | Next.js 14, React 18, pure CSS | 🟢 [Vercel](https://pemdi-aceh-tengah.vercel.app) |
+| [**PemdiAcehTengah**](https://github.com/Niumination/PemdiAcehTengah) | Portal Pemerintah Digital — 52 OPD, 70 pages SSG | Next.js 14, React 18, pure CSS | ⏸️ Paused (Vercel 503) |
 | [**niu-dash**](https://github.com/Niumination/niu-dash) | Ecosystem dashboard — 76+ proyek tracked, v2.16.8 | Vanilla JS, HTML/CSS | 🟢 [GH Pages](https://niumination.github.io/niu-dash) |
 | [**Flame-ADE**](https://github.com/Niumination/Flame-ADE) | AI-native terminal emulator — Tauri 2 + Rust + React 19 | Tauri 2, Rust, React 19 | 🟢 GitHub |
 | [**Niu-LKH**](https://github.com/Niumination/Niu-LKH) | Laporan Keuangan Hijau v3.1.1 — 100% Done 🎉 | React 19, Vite 6, Tailwind v4, Supabase | 🟢 [GH Pages](https://niumination.github.io/Niu-LKH) |
 | [**didong-code**](https://github.com/Niumination/didong-code) | Agentic Dev Environment — Electron + React + TypeScript | Electron, React 18, TypeScript | 🟢 GitHub |
-| [**kune-ya.com**](https://github.com/Niumination/kune-ya.com) | AI Chat dengan Retrieval-Augmented Generation | React, TypeScript, Vercel | 🟢 [Vercel](https://kune-ya.com) |
-| [**niu-dash-fullstack**](https://github.com/Niumination/niu-dash-fullstack) | Next.js 16 fullstack dashboard — Prisma, Three.js | Next.js 16, React 19, Prisma 7 | ⚪ Local |
+| [**kune-ya.com**](https://github.com/Niumination/kune-ya.com) | AI Chat dengan Retrieval-Augmented Generation | React, TypeScript, Vercel | ⚪ NXDOMAIN (`kune-ya.com`) |
+| [**niu-dash-fullstack**](https://github.com/Niumination/niu-dash-fullstack) | Next.js 16 fullstack dashboard — Prisma, Three.js | Next.js 16, React 19, Prisma 7 | ⚪ Local / Paused |
 | [**mac-web-dashboard**](https://github.com/Niumination/mac-web-dashboard) | macOS Dashboard v1.1.0 — +AI Workspace | Next.js 14, React 18, Tailwind | 🟢 GitHub |
 
 ---
@@ -107,11 +107,11 @@ Loading recent GitHub activity...
 ### 🏛️ Pemerintahan & SPBE
 | Repo | Status | Deploy |
 |------|--------|--------|
-| PemdiAcehTengah | 🟢 Active | [Vercel](https://pemdi-aceh-tengah.vercel.app) |
+| PemdiAcehTengah | ⏸️ Paused (503) | [Vercel](https://pemdi-aceh-tengah.vercel.app) |
 | cc-acehtengah | 💤 Hiatus — pindah ke sapa-ai | Archived |
 | Niu-LKH | ✅ 100% | [GH Pages](https://niumination.github.io/Niu-LKH) |
 | AuditTI-AT | ✅ Live | [GH Pages](https://niumination.github.io/AuditTI-AT) |
-| kms-spbe | ✅ Live | Vercel |
+| kms-spbe | ⚪ Tidak ada di Vercel (000) | — |
 
 ### 🤖 AI & Coding Agent
 | Repo | Status | Stack |
@@ -125,7 +125,7 @@ Loading recent GitHub activity...
 | Repo | Status | Stack |
 |------|--------|-------|
 | niu-dash | 🟢 v2.16.8 | Vanilla JS |
-| niu-dash-fullstack | ✅ Active | Next.js 16, Prisma 7 |
+| niu-dash-fullstack | ⏸️ Paused (503) | Next.js 16, Prisma 7 |
 | mac-web-dashboard | ✅ v1.1.0 | Next.js 14 |
 | x-downloader | ✅ v2.0.0 | Tauri 2, Rust, React |
 | TEDEO | ✅ T1-T4 Fixed | Express, React, PostgreSQL |

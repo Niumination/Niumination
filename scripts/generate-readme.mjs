@@ -142,11 +142,11 @@ Loading recent GitHub activity...
 ### 🏛️ Pemerintahan & SPBE
 | Repo | Status | Deploy |
 |------|--------|--------|
-| PemdiAcehTengah | 🟢 Active | [Vercel](https://pemdi-aceh-tengah.vercel.app) |
+| PemdiAcehTengah | ⏸️ Paused (503) | [Vercel](https://pemdi-aceh-tengah.vercel.app) |
 | cc-acehtengah | 💤 Hiatus — pindah ke sapa-ai | Archived |
 | Niu-LKH | ✅ 100% | [GH Pages](https://niumination.github.io/Niu-LKH) |
 | AuditTI-AT | ✅ Live | [GH Pages](https://niumination.github.io/AuditTI-AT) |
-| kms-spbe | ✅ Live | Vercel |
+| kms-spbe | ⚪ Tidak ada di Vercel (000) | — |
 
 ### 🤖 AI & Coding Agent
 | Repo | Status | Stack |
@@ -160,7 +160,7 @@ Loading recent GitHub activity...
 | Repo | Status | Stack |
 |------|--------|-------|
 | niu-dash | 🟢 v2.16.8 | Vanilla JS |
-| niu-dash-fullstack | ✅ Active | Next.js 16, Prisma 7 |
+| niu-dash-fullstack | ⏸️ Paused (503) | Next.js 16, Prisma 7 |
 | mac-web-dashboard | ✅ v1.1.0 | Next.js 14 |
 | x-downloader | ✅ v2.0.0 | Tauri 2, Rust, React |
 | TEDEO | ✅ T1-T4 Fixed | Express, React, PostgreSQL |
